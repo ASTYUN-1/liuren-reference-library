@@ -1,8 +1,8 @@
 {
   "title": "大六壬参考书库",
   "archived_on": "2026-12-06",
-  "source_file_count": 63,
-  "source_bytes": 3298660,
+  "source_file_count": 72,
+  "source_bytes": 4948662,
   "files": [
     {
       "path": "书籍/古籍与译解/大六壬会纂指南卷三_白话译解.md",
@@ -381,6 +381,70 @@
       "bytes": 10461,
       "sha256": "98eb2a806b7d790b0a4806a338eec2bd3ab047a3af536ae08fe9dda22d18946c",
       "encoding": "UTF-8"
+    },
+    {
+      "path": "书籍/补充古籍/六壬断案-宋-邵彦和.txt",
+      "bytes": 252525,
+      "sha256": "daaa8f3eb5a4d2b06c277b6373b45b4afa99210dc33067be48e9de831528b7af",
+      "encoding": "UTF-8"
+    },
+    {
+      "path": "书籍/补充古籍/六壬大全-明-郭载騋.txt",
+      "bytes": 850311,
+      "sha256": "c82bbd18f2d1efb7afd57f8bd9691685146685c119089e522d7c9f16d9dc5ba2",
+      "encoding": "UTF-8"
+    },
+    {
+      "path": "书籍/补充古籍/大六壬心镜加排盘（打印）.txt",
+      "bytes": 193051,
+      "sha256": "c476650481476b9e7f1bac870e6c83b84c4e586af6a40e0b1762bacbdb6b7816",
+      "encoding": "UTF-8"
+    },
+    {
+      "path": "书籍/补充古籍/六壬指南-明-陈公献.txt",
+      "bytes": 78033,
+      "sha256": "3e1c574e010be9542c0065c2973feafccc846828270e997eb12c3da9e02aeec3",
+      "encoding": "UTF-8"
+    },
+    {
+      "path": "书籍/补充古籍/六壬经纬-清-京江铁瓮子.txt",
+      "bytes": 76696,
+      "sha256": "70fc85f758488214d33a760027dd911394501c5e0c2dcfc386530ae2d3e92391",
+      "encoding": "UTF-8"
+    },
+    {
+      "path": "书籍/补充古籍/大六壬说约/大六壬说约.txt",
+      "bytes": 50065,
+      "sha256": "2b4b22547f426e3478f1000b3d233f62d47458a2b5755d1a92a73a863a39e114",
+      "encoding": "UTF-8"
+    },
+    {
+      "path": "书籍/补充古籍/大六壬说约/大六壬说约卷中.txt",
+      "bytes": 44585,
+      "sha256": "7396af4c32d18d18eed04fb58e3784ff88396715acf2e5da8d0631e1000c4250",
+      "encoding": "UTF-8"
+    },
+    {
+      "path": "书籍/补充古籍/大六壬说约/大六壬说约卷下.txt",
+      "bytes": 19819,
+      "sha256": "c57abbd3120318ed79c986ca2f13a9d5395c5c1e310cbda977fc223c5ea4a716",
+      "encoding": "UTF-8"
+    },
+    {
+      "path": "书籍/补充古籍/大六壬说约/大六壬说约卷末.txt",
+      "bytes": 84917,
+      "sha256": "0ed4ff2f23ac4a6486338f59b38923abd06910b6d24ce4c050265df7fe79b0ac",
+      "encoding": "UTF-8"
+    }
+  ],
+  "batches": [
+    {
+      "name": "指定书单",
+      "source_file_count": 63
+    },
+    {
+      "name": "补充古籍六部",
+      "source_file_count": 9
     }
   ]
 }
